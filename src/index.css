@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #D1B48C;
+  --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
+  --font-cursive: 'Playwrite GB S', cursive;
+  --font-geist: 'Geist', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Base custom styles to apply throughout the app */
+@layer base {
+  body {
+    background-color: #00030D;
+    color: #f3f4f6;
+  }
+}
+
+/* Glassmorphism utility card styling */
+.glass-panel {
+  background: rgba(26, 27, 35, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(209, 180, 140, 0.15);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(209, 180, 140, 0.4);
+  box-shadow: 0 12px 30px rgba(209, 180, 140, 0.08);
+}
+
+/* LiquidGlass specific overrides removed */
+
+/* Navbar glass effect */
+.nav-glass {
+  background: rgba(0, 3, 13, 0.6);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border-bottom: 1px solid rgba(209, 180, 140, 0.12);
+}
+
+/* Infinite Marquee Scrolling */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 45s linear infinite;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marquee-right 45s linear infinite;
+}
+
+.marquee-container:hover .animate-marquee-left,
+.marquee-container:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+/* Gradient mask for fading edges */
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+}
+
+
