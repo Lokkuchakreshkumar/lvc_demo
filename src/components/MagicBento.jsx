@@ -538,7 +538,7 @@ const MagicBento = ({
                     <video 
                       src={card.video} 
                       className="magic-bento-media" 
-                      autoPlay 
+                      autoPlay
                       loop 
                       muted 
                       playsInline
@@ -677,7 +677,7 @@ const MagicBento = ({
                   <video 
                     src={card.video} 
                     className="magic-bento-media" 
-                    autoPlay 
+                    autoPlay
                     loop 
                     muted 
                     playsInline

@@ -40,7 +40,7 @@ export function FeaturesList() {
   return (
     <section
       id="features"
-      className="bg-[#00030D] max-w-7xl mx-auto w-full py-10"
+      className="bg-[#000311] max-w-7xl mx-auto w-full py-10"
     >
       <div className="w-full flex flex-col">
         {/* Top border of the first item */}
