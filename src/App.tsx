@@ -40,14 +40,14 @@ const row2Items = [
 function App() {
 
   return (
-    <div className="min-h-screen text-[#f3f4f6] font-sans flex flex-col relative overflow-hidden bg-[#000311]">
+    <div className="min-h-screen text-[#f3f4f6] font-sans flex flex-col relative overflow-hidden bg-[#000311] md:bg-[#01020E]">
       
       {/* Decorative ambient gradient for rest of the page removed to fix background color differences */}
 
       {/* Navigation Header - Custom Glass Effect */}
       <header className="fixed top-0 left-0 w-full z-50 pt-6 px-6 md:px-12 pointer-events-none flex items-start justify-between">
         {/* Logo + Brand */}
-        <div className="pointer-events-auto hidden sm:flex items-center space-x-4 bg-[#000311]/60 backdrop-blur-xl px-6 py-3.5 rounded-full border border-white/10 shadow-lg">
+        <div className="pointer-events-auto hidden sm:flex items-center space-x-4 bg-[#000311]/60 md:bg-[#01020E]/60 backdrop-blur-xl px-6 py-3.5 rounded-full border border-white/10 shadow-lg">
           <img
             src={lvcLogo}
             alt="LVC Solutions Logo"
@@ -65,7 +65,7 @@ function App() {
       </header>
 
       {/* Hero Wrapper - exactly full viewport height, image fits within */}
-      <section className="relative w-full h-screen bg-[#000311] flex flex-col justify-start items-center overflow-hidden pb-6 px-4">
+      <section className="relative w-full h-screen bg-[#000311] md:bg-[#01020E] flex flex-col justify-start items-center overflow-hidden pb-6 px-4">
         {/* Spacer to keep text below the floating nav */}
         <div className="h-28 md:h-36 lg:h-40 shrink-0 w-full"></div>
 
@@ -100,7 +100,7 @@ function App() {
       </section>
 
       {/* Main Container for Remaining Sections (using solid background #00030D) */}
-      <main className="flex-grow w-full z-10 relative bg-[#000311] py-12 md:py-20">
+      <main className="flex-grow w-full z-10 relative bg-[#000311] md:bg-[#01020E] py-12 md:py-20">
         
         {/* Industries We Serve Marquee Section */}
         <section id="industries" className="py-12 border-b border-white/5 overflow-hidden">
@@ -171,7 +171,7 @@ function App() {
         </section>
 
         {/* Compliance / Government Verification Section */}
-        <section id="compliance" className="py-16 border-b border-white/5 bg-[#000311]">
+        <section id="compliance" className="py-16 border-b border-white/5 bg-[#000311] md:bg-[#01020E]">
           <div className="max-w-4xl mx-auto px-6 text-center">
             
             {/* Main Header */}

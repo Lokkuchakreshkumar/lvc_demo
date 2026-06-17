@@ -15,6 +15,11 @@
     background-color: #000311;
     color: #f3f4f6;
   }
+  @media (min-width: 768px) {
+    body {
+      background-color: #01020E;
+    }
+  }
 }
 
 /* Glassmorphism utility card styling */

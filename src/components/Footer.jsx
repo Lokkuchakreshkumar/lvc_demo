@@ -6,7 +6,7 @@ import MagicBento from './MagicBento';
 
 export function Footer() {
   return (
-    <div className="w-full bg-[#000311] text-white pt-10">
+    <div className="w-full bg-[#000311] md:bg-[#01020E] text-white pt-10">
       {/* Services We Offer - Magic Bento */}
       <div className="max-w-7xl mx-auto px-6 mb-24 relative z-10 pt-4">
         <h2 className="text-4xl md:text-5xl font-display font-semibold mb-12 text-center text-white">
@@ -38,7 +38,7 @@ export function Footer() {
         ></div>
         
         {/* Fading mask for the dots at the top */}
-        <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-[#000311] to-transparent z-0"></div>
+        <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-[#000311] md:from-[#01020E] to-transparent z-0"></div>
 
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           
